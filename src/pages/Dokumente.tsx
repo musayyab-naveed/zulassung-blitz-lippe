@@ -29,6 +29,11 @@ const VOR_ORT = [
   },
 ];
 
+/**
+ * Original-Formulare des Kreises Lippe (Serviceportal kreis-lippe.de → Zulassung/Abmeldung → Formulare).
+ * Vollmacht = Seite 1 der dreiseitigen Kreis-Datei (Seite 2 Anlage Verwendungszweck, Seite 3 SEPA),
+ * SEPA und Abmeldung unverändert. Ausfüllbare Felder bleiben erhalten.
+ */
 const documents = [
   {
     title: "Vollmacht für die Zulassung",
@@ -36,6 +41,7 @@ const documents = [
       "Damit dürfen wir Ihr Fahrzeug in Ihrem Namen anmelden, ummelden oder wieder zulassen.",
     href: "/documents/Vollmacht_Zulassung.pdf",
     hinweis: "Bitte unterschreiben und eine Kopie Ihres Ausweises mitgeben.",
+    stand: "11/2026",
   },
   {
     title: "SEPA-Lastschriftmandat",
@@ -43,13 +49,15 @@ const documents = [
       "Für den Einzug der KFZ-Steuer durch das Hauptzollamt. Wird bei jeder Zulassung benötigt.",
     href: "/documents/SEPA_Lastschriftmandat.pdf",
     hinweis: "IBAN eintragen und unterschreiben.",
+    stand: "03/2026",
   },
   {
     title: "Antrag auf Außerbetriebsetzung (Abmeldung)",
     description:
       "Der Antrag für die Abmeldung. Kommen Sie vorbei, füllen wir ihn mit Ihnen aus – ausgedruckt brauchen Sie ihn nur im PREMIUM-Paket.",
-    href: "/documents/Antrag_AB_2026-03.pdf",
+    href: "/documents/Antrag_Abmeldung.pdf",
     hinweis: "Bitte unterschreiben und eine Kopie Ihres Ausweises mitgeben.",
+    stand: "11/2026",
   },
 ];
 
@@ -84,6 +92,9 @@ const Dokumente = () => {
                       <h2 className="text-lg font-bold text-secondary">{document.title}</h2>
                       <p className="mt-1 text-sm text-muted-foreground">{document.description}</p>
                       <p className="mt-1 text-xs font-semibold text-secondary">{document.hinweis}</p>
+                      <p className="mt-1 text-xs text-muted-foreground">
+                        Original vom Kreis Lippe · Stand {document.stand} · am Computer ausfüllbar
+                      </p>
                     </div>
                   </div>
                   <Button variant="cta" className="sm:flex-shrink-0" asChild>

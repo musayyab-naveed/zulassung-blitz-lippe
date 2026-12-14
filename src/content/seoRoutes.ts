@@ -131,7 +131,7 @@ export const ROUTE_SEO: RouteSeo[] = [
     path: "/dokumente",
     title: "Formulare KFZ-Zulassung Lippe: Vollmacht, SEPA, Abmeldung",
     description:
-      "Vollmacht, SEPA-Lastschriftmandat und Antrag auf Außerbetriebsetzung als PDF zum Ausdrucken – mit Erklärung, wann Sie welches Formular brauchen.",
+      "Aktuelle Original-Formulare des Kreises Lippe: Vollmacht, SEPA-Lastschriftmandat und Antrag auf Abmeldung als PDF – am Computer ausfüllbar.",
   },
   {
     path: "/ueber-uns",

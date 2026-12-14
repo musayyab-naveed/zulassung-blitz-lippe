@@ -13,6 +13,12 @@
   to = "/.netlify/functions/lead"
   status = 200
 
+# Formular-Datei umbenannt (Kreis Lippe, Stand 11/2026) – alte Adresse bleibt gültig
+[[redirects]]
+  from = "/documents/Antrag_AB_2026-03.pdf"
+  to = "/documents/Antrag_Abmeldung.pdf"
+  status = 301
+
 # Alte Blog-Adressen dauerhaft auf die FAQ leiten
 [[redirects]]
   from = "/blog"

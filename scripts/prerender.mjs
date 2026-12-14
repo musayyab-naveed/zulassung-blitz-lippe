@@ -203,6 +203,7 @@ const ortsseitenDatum = gitDatum("src/content/ortsseiten.ts");
 const seitenDatum = new Map([
   ["/zulassungsstelle-bad-salzuflen", gitDatum("src/content/zulassungsstelle.ts")],
   ["/fahrzeugankauf", gitDatum("src/pages/Fahrzeugankauf.tsx")],
+  ["/dokumente", gitDatum("public/documents")],
 ]);
 const sitemap = [
   '<?xml version="1.0" encoding="UTF-8"?>',
